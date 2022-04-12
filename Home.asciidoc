@@ -40,7 +40,7 @@ $plugins = [
     ,'http'=>null
     ,'view_html'=>null
 ];
-\PMVC\Load::plug();
+\PMVC\Load::plug(plugins);
 $b = new \PMVC\MappingBuilder();
 $b->addForward('home', [ _TYPE=>'view' ]);
 $b->addAction('index', function($m, $f){
