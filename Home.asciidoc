@@ -28,7 +28,7 @@ ${_INIT_CONFIG}=[
 * setHeader
 * Process:
 ** _processHeader
-** ActionForward == > ActionForward->go() == > ActionForward->Process()
+** ActionForward == > ActionForward->go() == > ActionForward->_processHeader()
 
 ```php
 
