@@ -21,3 +21,15 @@ ${_INIT_CONFIG}=[
    ]
 ];
 ```
+
+== Http header are process by ActionForward
+* cleanHeader
+* getHeader
+* setHeader
+* Process:
+   * _processHeader
+   * ActionForward --> ActionForward->go() --> ActionForward->Process()
+```php
+
+```
+
