@@ -9,3 +9,5 @@ toc::[]
 ```php
 \PMVC\plug('view')['headers']
 ```
+
+=== Set headers with theme config
