@@ -32,3 +32,17 @@ ${_INIT_CONFIG}=[
 ActionForward ==> ActionForward->go() ==> ActionForward->_processHeader()
 ```
 
+== ActionForward Example
+```php
+include(__DIR__.'/vendor/autoload.php');
+\PMVC\Load::plug();
+$b = new \PMVC\MappingBuilder();
+$b->addForward('home', [ _TYPE=>'view' ]);
+$b->addAction('index', function($m, $f){
+   $home = $m->get('home');
+   return $home;
+});
+$controller = \PMVC\plug('controller',[
+    _VIEW_ENGINE=>'json'
+])->process($b);
+```
