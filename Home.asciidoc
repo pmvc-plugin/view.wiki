@@ -35,6 +35,11 @@ ActionForward ==> ActionForward->go() ==> ActionForward->_processHeader()
 == ActionForward Example
 ```php
 include(__DIR__.'/vendor/autoload.php');
+$plugins = [
+    ,'dispatcher'=>null
+    ,'http'=>null
+    ,'view_html'=>null
+];
 \PMVC\Load::plug();
 $b = new \PMVC\MappingBuilder();
 $b->addForward('home', [ _TYPE=>'view' ]);
@@ -43,6 +48,6 @@ $b->addAction('index', function($m, $f){
    return $home;
 });
 $controller = \PMVC\plug('controller',[
-    _VIEW_ENGINE=>'json'
+    _VIEW_ENGINE=>'html'
 ])->process($b);
 ```
