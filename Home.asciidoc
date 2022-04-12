@@ -11,3 +11,13 @@ toc::[]
 ```
 
 === Set headers with theme config
+* Config location : [SiteFolder]/themes/[ThemeName]/config/config.php
+* You could set theme config with backend -> headers, and backend config will merge back to view plugin.
+
+```php
+${_INIT_CONFIG}=[
+   'backend' => [
+      'headers' => []
+   ]
+];
+```
