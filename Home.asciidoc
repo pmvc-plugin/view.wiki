@@ -2,4 +2,10 @@
 :toc-placement!:
 toc::[]
 
-== How to process Header?
+== How to config Header?
+* All headers could set with view plugin.
+** view plugin is connect with view_xxx engine.
+
+```php
+\PMVC\plug('view')['headers']
+```
